@@ -1,4 +1,4 @@
-# Virus Scanner
+# Threat Guard
 
 A C++ static malware scanning project that recursively analyzes files and filters potential targets based on file permissions and MIME types.
 
